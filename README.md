@@ -1,16 +1,23 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Sherzodjon Jorayev</h1>
+<h3 align="center">Developer from Uzbekistan 🇺🇿 — building with AI, web & automation</h3>
 
-<!--
-**sherzodjonjorayev374-alt/sherzodjonjorayev374-alt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=sherzodjonjorayev374-alt&color=blue&style=flat" alt="profile views" />
+</p>
 
-Here are some ideas to get you started:
+### 🚀 About me
+- 🔭 Working on AI-powered tools, web apps and automation
+- 🌱 Currently learning: Python, JavaScript, Git & AI APIs
+- 🤝 Open to collaboration on open-source projects
+- 🌍 Languages: Uzbek, Russian, English
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech stack
+<p>
+  <img src="https://skillicons.dev/icons?i=python,js,html,css,git,github,vscode,linux&perline=8" alt="tech stack" />
+</p>
+
+### 📊 GitHub stats
+<p>
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=sherzodjonjorayev374-alt&show_icons=true&theme=tokyonight&hide_border=true" alt="stats" />
+  <img height="160" src="https://streak-stats.demolab.com?user=sherzodjonjorayev374-alt&theme=tokyonight&hide_border=true" alt="streak" />
+</p>
