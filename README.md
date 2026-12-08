@@ -81,6 +81,52 @@ me = SherzodjonJorayev()
 
 ---
 
+## 🚀 Projects
+
+### 👁️ Computer Vision
+| Project | What it does | Stack |
+|---|---|---|
+| [**road-accident-detection**](https://github.com/sherzodjonjorayev374-alt/road-accident-detection) | Detects road accidents in traffic video (tracking + collision logic) | YOLOv8 · ByteTrack · OpenCV |
+| [**realtime-object-detection**](https://github.com/sherzodjonjorayev374-alt/realtime-object-detection) | Image / video / webcam object detection web app | YOLOv8 · Streamlit |
+| [**vehicle-counter-tracking**](https://github.com/sherzodjonjorayev374-alt/vehicle-counter-tracking) | Direction-aware vehicle counting for traffic analytics | YOLOv8 · ByteTrack |
+| [**license-plate-reader-anpr**](https://github.com/sherzodjonjorayev374-alt/license-plate-reader-anpr) | Reads number plates from photos and video | OpenCV · EasyOCR · YOLO |
+| [**crop-disease-detection**](https://github.com/sherzodjonjorayev374-alt/crop-disease-detection) | Leaf disease diagnosis with Grad-CAM explanations | PyTorch · EfficientNet |
+| [**ai-fitness-pose-counter**](https://github.com/sherzodjonjorayev374-alt/ai-fitness-pose-counter) | Counts squats, push-ups and curls from the webcam | MediaPipe · OpenCV |
+| [**face-privacy-blur**](https://github.com/sherzodjonjorayev374-alt/face-privacy-blur) | Automatic face anonymization (blur / pixelate) | MediaPipe · OpenCV |
+| [**smart-document-scanner**](https://github.com/sherzodjonjorayev374-alt/smart-document-scanner) | Phone photo → clean scan + OCR | OpenCV · Tesseract |
+| [**semantic-image-search-clip**](https://github.com/sherzodjonjorayev374-alt/semantic-image-search-clip) | Search photos with natural language | CLIP · Streamlit |
+
+### 🧠 Deep Learning & ML
+| Project | What it does | Stack |
+|---|---|---|
+| [**image-classifier-transfer-learning**](https://github.com/sherzodjonjorayev374-alt/image-classifier-transfer-learning) | Train a custom image classifier on any dataset | PyTorch · Gradio |
+| [**handwritten-digit-recognizer**](https://github.com/sherzodjonjorayev374-alt/handwritten-digit-recognizer) | Draw a digit, a CNN recognizes it | PyTorch · Gradio |
+| [**house-price-prediction-ml**](https://github.com/sherzodjonjorayev374-alt/house-price-prediction-ml) | End-to-end regression with model comparison and API | scikit-learn · FastAPI |
+
+### 💬 NLP, LLM & Speech
+| Project | What it does | Stack |
+|---|---|---|
+| [**uzbek-rag-chatbot**](https://github.com/sherzodjonjorayev374-alt/uzbek-rag-chatbot) | Chat with your documents in Uzbek, with cited sources | RAG · Claude · Streamlit |
+| [**uzbek-sentiment-analysis**](https://github.com/sherzodjonjorayev374-alt/uzbek-sentiment-analysis) | Positive / neutral / negative for Uzbek text (Latin + Cyrillic) | scikit-learn · FastAPI |
+| [**speech-to-text-whisper**](https://github.com/sherzodjonjorayev374-alt/speech-to-text-whisper) | Multilingual transcription and SRT subtitles | faster-whisper · Gradio |
+
+### ⚙️ Backend, Bots & Automation
+| Project | What it does | Stack |
+|---|---|---|
+| [**fastapi-ai-backend**](https://github.com/sherzodjonjorayev374-alt/fastapi-ai-backend) | Async LLM API with auth, rate limiting, streaming, Docker | FastAPI · Claude · Docker |
+| [**ai-telegram-bot**](https://github.com/sherzodjonjorayev374-alt/ai-telegram-bot) | AI assistant in Telegram with memory and translation | python-telegram-bot · Claude |
+| [**currency-weather-bot**](https://github.com/sherzodjonjorayev374-alt/currency-weather-bot) | CBU exchange rates, converter and weather | Telegram · Open-Meteo |
+| [**async-web-scraper**](https://github.com/sherzodjonjorayev374-alt/async-web-scraper) | Polite, concurrent scraper with retries and export | asyncio · httpx · BS4 |
+
+### 🎨 Web & Games
+| Project | What it does | Stack |
+|---|---|---|
+| [**nextjs-ai-dashboard**](https://github.com/sherzodjonjorayev374-alt/nextjs-ai-dashboard) | Analytics dashboard with KPI cards, charts and insights | Next.js · TypeScript · Tailwind |
+| [**sherzodjonjorayev374-alt.github.io**](https://github.com/sherzodjonjorayev374-alt/sherzodjonjorayev374-alt.github.io) | Personal portfolio website | HTML · CSS · JavaScript |
+| [**neon-orbit-game**](https://github.com/sherzodjonjorayev374-alt/neon-orbit-game) | Original one-button neon arcade game | JavaScript · Canvas |
+
+---
+
 ## 📈 GitHub analytics
 
 <p align="center">
